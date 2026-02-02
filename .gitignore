@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Miscellaneous
 *.class
 *.log
@@ -45,6 +46,8 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 =======
+=======
+>>>>>>> 03566da09bbfeeef62a41568d8a526bbf788f1b9
 # Gradle files
 .gradle/
 build/
@@ -79,4 +82,7 @@ google-services.json
 
 # Android Profiling
 *.hprof
+<<<<<<< HEAD
 >>>>>>> 13a5abb776c6d065d274ec57a7471a4e4a48b619
+=======
+>>>>>>> 03566da09bbfeeef62a41568d8a526bbf788f1b9
